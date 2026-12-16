@@ -1,5 +1,11 @@
 # 💫 About Me:
-Hi! I'm Augustin Thierry, a passionate Full-Stack Developer from Haiti 🇭🇹.<br><br>I'm passionate about building modern, responsive, and user-friendly web applications. I enjoy turning ideas into practical digital solutions and continuously improving my development skills.<br><br>🚀 What I'm working on:<br>- Building full-stack applications using PHP .<br>- Developing modern user interfaces with React.js and Tailwind CSS.<br>- Improving my skills in MySQL, and software architecture.<br>- Working on real-world projects and exploring new technologies.<br><br>💡 My Goals:<br>- Become an excellent Full-Stack Software Engineer.<br>- Build scalable and high-quality web applications.<br>- Collaborate with international teams and clients.<br>- Keep learning, building, and growing as a developer.<br><br>🤝 I'm interested in: Freelance projects, remote opportunities, and meaningful collaborations.<br><br>📫 Let's connect and build something great together!
+
+## About Me
+
+Hi, I'm Augustin Jonathan, a web developer from Haiti 🇭🇹.
+
+I enjoy building websites and web applications, learning new technologies, and improving my coding skills. I mainly work with PHP, JavaScript, React.js, and MySQL. I'm currently learning Laravel and TypeScript to improve my skills as a Full-Stack Developer. I like working on personal projects, solving problems, and bringing ideas to life through code. I'm always open to connecting with other developers and exploring new opportunities.
+<br><br>🚀 What I'm working on:<br>- Building secure full-stack applications using PHP .<br>- Developing my front-end with React.js and Tailwind CSS and Framer Motion.<br>- Improving my skills in MySQL, and software architecture.<br>-Exploring new technologies.<br><br>💡 My Goals:<br>- Become an excellent Full-Stack Software Engineer.<br>- Build modern web applications.<br>- Collaborate with international teams and clients.<br>- Keep learning, building, and growing as a developer.<br><br>🤝 I'm interested in: Freelance projects, remote opportunities, and impactful collaborations.<br><br>📫 Let's connect and build something great together!
 
 
 # 💻 Tech Stack:
